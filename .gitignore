@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+build/
+
+# environment variables
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# cache
+.cache/
+.temp/
+.tmp/
+
+# testing
+coverage/
+
+# Vite specific
+.vite/
+
+# misc
+*.local
